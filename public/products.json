@@ -1,0 +1,144 @@
+[
+    {
+        "id": 1,
+        "name": "Кроссовки",
+        "description": "Стильные и удобные кроссовки",
+        "price": 2500,
+        "imageUrl" : "/kr-5//shoes.jpg",
+        "additionalInformation": {
+            "Материал": "Искусственная кожа, резина",
+            "Страна производства": "Китай",
+            "Пол": "Унисекс"
+        },
+        "category": "shoes",
+        "badgeText": "Новинка",
+        "badgeType": "new",
+        "isAvailable": true,
+        "rating": 4.2
+    },
+    {
+        "id": 2,
+        "name": "Цветные карандаши",
+        "description": "Яркие и прочные цветные карандаши",
+        "price": 200,
+        "imageUrl" : "/kr-5//pencils.jpg",
+        "additionalInformation": {
+            "Количество цветов": "12",
+            "Материал корпуса": "Дерево",
+            "Тип": "Шестигранные"
+        },
+        "category": "stationery",
+        "isAvailable": true,
+        "rating": 4.5
+    },
+    {
+        "id": 3,
+        "name": "Парфюм",
+        "description": "Ароматный парфюм для женщин",
+        "price": 5000,
+        "imageUrl" : "/kr-5//perfume.jpg",
+        "additionalInformation": {
+            "Объем": "50 мл",
+            "Тип аромата": "Цветочный",
+            "Назначение": "Для женщин"
+        },
+        "category": "perfume",
+        "isAvailable": true,
+        "rating": 4.9
+    },
+    {
+        "id": 4,
+        "name": "Книга",
+        "description": "Очень интересная книга",
+        "price": 400,
+        "imageUrl" : "/kr-5//book.jpg",
+        "additionalInformation": {
+            "Язык": "Русский",
+            "Переплет": "Мягкий",
+            "Формат": "А5"
+        },
+        "category": "books",
+        "isAvailable": false,
+        "rating": 4.7
+    },
+    {
+        "id": 5,
+        "name": "Настенные часы",
+        "description": "Полезный и красивый предмет для Вашего интерьера",
+        "price": 900,
+        "oldPrice": 1200,
+        "imageUrl" : "/kr-5//clock.jpg",
+        "additionalInformation": {
+            "Тип механизма": "Кварцевый",
+            "Источник питания": "Батарейка AA",
+            "Материал корпуса": "Пластик"
+        },
+        "category": "home",
+        "badgeText": "Скидка",
+        "badgeType": "sale",
+        "isAvailable": true,
+        "rating": 4.1
+    },
+    {
+        "id": 6,
+        "name": "Пальто",
+        "description": "Стильное демисезонное пальто",
+        "price": 6500,
+        "imageUrl" : "/kr-5//coat.jpg",
+        "additionalInformation": {
+            "Сезон": "Демисезонное",
+            "Материал": "Шерсть, полиэстер",
+            "Стиль": "Повседневный"
+        },
+        "category": "clothes",
+        "isAvailable": true,
+        "rating": 4.5
+    },
+    {
+        "id": 7,
+        "name": "Кукла-пупс",
+        "description": "Отличный подарок для девочек",
+        "price": 2200,
+        "imageUrl" : "/kr-5//doll.jpg",
+        "additionalInformation": {
+            "Материал": "Пластик, текстиль",
+            "Высота": "30 см",
+            "Возраст": "От 3 лет"
+        },
+        "category": "toys",
+        "isAvailable": true,
+        "rating": 0.0
+    },
+    {
+        "id": 8,
+        "name": "Мобильный телефон",
+        "description": "Стильный дизайн, мощный аккумулятор, много встроенных функций",
+        "price": 9000,
+        "imageUrl" : "/kr-5/mobile phone.jpg",
+        "additionalInformation": {
+            "Цвет": "Черный",
+            "Поддержка сети": "4G",
+            "Емкость аккумулятора": "5000 мА·ч"
+        },
+        "category": "electronics",
+        "isAvailable": true,
+        "rating": 4.4
+    },
+    {
+        "id": 9,
+        "name": "Ожерелье",
+        "description": "Стильный аксессуар для любого образа",
+        "price": 500,
+        "imageUrl" : "/kr-5//necklace.jpg",
+        "additionalInformation": {
+            "Материал": "Бижутерный сплав",
+            "Цвет": "Золотистый",
+            "Тип застежки": "Карабин"
+        },
+        "category": "accessories",
+        "badgeText": "Хит",
+        "badgeType": "popular",
+        "isAvailable": false,
+        "rating": 4.6
+    }
+]
