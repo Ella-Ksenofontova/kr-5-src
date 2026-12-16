@@ -5,7 +5,7 @@ export default function Header() {
 
     return (
         <header className="header">
-            <h1>MyShop</h1>
+            <h1><a className="header__link">MyShop</a></h1>
             <button className={`header__menu-button ${menuIsOpen ? 'header__menu-button_open' : ''}`} onClick={() => setMenuIsOpen(!menuIsOpen)}>
                 <div className="visually-hidden">Открыть меню</div>
                 <span className="header__menu-stripe"></span>

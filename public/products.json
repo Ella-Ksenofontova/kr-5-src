@@ -114,7 +114,7 @@
         "name": "Мобильный телефон",
         "description": "Стильный дизайн, мощный аккумулятор, много встроенных функций",
         "price": 9000,
-        "imageUrl" : "/kr-5-srcmobile phone.jpg",
+        "imageUrl" : "/kr-5-src/mobile phone.jpg",
         "additionalInformation": {
             "Цвет": "Черный",
             "Поддержка сети": "4G",
