@@ -24,7 +24,7 @@ export default function ProductCard({ productInfo, cartItems, onCartUpdate}: {
                     <p className="product-card__rating">⭐ {productInfo.rating}</p>
                     <p className="product-card__price">{`${productInfo.price.toFixed(2)} руб.`}</p>
                 </div>
-                <a className="product-card__button" href={`/kr-5/catalog/${productInfo.id}`}>
+                <a className="product-card__button" href={`/kr-5-src/catalog/${productInfo.id}`}>
                     Подробнее
                 </a>
                 <button className="product-card__button" disabled={!productInfo.isAvailable}

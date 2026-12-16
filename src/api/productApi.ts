@@ -3,7 +3,7 @@ import type { Product } from "../types";
 export const fetchProducts = async (): Promise<
     {ok: true, products: Product[]} | {ok: false, error: string}
 > => {
-  const response = await fetch('/kr-5/products.json', {
+  const response = await fetch('/kr-5-src/products.json', {
     signal: AbortSignal.timeout(10000)
   });
   if (response.ok) {

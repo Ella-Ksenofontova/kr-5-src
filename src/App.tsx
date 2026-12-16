@@ -12,12 +12,12 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/kr-5/" element={<HomePage/>}/>
-        <Route path="/kr-5/catalog" element={<CatalogPage/>}/>
-        <Route path="/kr-5/catalog/:id" element={<ProductPage/>}/>
-        <Route path="/kr-5/contacts" element={<ContactPage/>}/>
-        <Route path="/kr-5/cart" element={<CartPage/>}/>
-        <Route path="/kr-5/order" element={<OrderPage/>}/>
+        <Route path="/kr-5-src/" element={<HomePage/>}/>
+        <Route path="/kr-5-src/catalog" element={<CatalogPage/>}/>
+        <Route path="/kr-5-src/catalog/:id" element={<ProductPage/>}/>
+        <Route path="/kr-5-src/contacts" element={<ContactPage/>}/>
+        <Route path="/kr-5-src/cart" element={<CartPage/>}/>
+        <Route path="/kr-5-src/order" element={<OrderPage/>}/>
         <Route path="*" element={<NotFoundPage/>}/>
       </Routes>
     </BrowserRouter>

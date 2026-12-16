@@ -34,15 +34,15 @@ export default function HomePage() {
                     <h2 className="section__title heading">Почему стоит выбрать наш магазин?</h2>
                     <ul className="advantages-list list">
                         <li className="advantages-list__item list-item">
-                            <img src="/kr-5/speed.png" alt="Иконка с часами, символ скорости доставки" className="advatages-list__image"/>
+                            <img src="/kr-5-src/speed.png" alt="Иконка с часами, символ скорости доставки" className="advatages-list__image"/>
                             <p className="advantages-list__description">Быстрая доставка в пределах двух недель</p>
                         </li>
                         <li className="advantages-list__item list-item">
-                            <img src="/kr-5/goods.png" alt="Иконка с корзиной, символ широкого ассортимента" className="advatages-list__image"/>
+                            <img src="/kr-5-src/goods.png" alt="Иконка с корзиной, символ широкого ассортимента" className="advatages-list__image"/>
                             <p className="advantages-list__description">Широкий ассортимент</p>
                         </li>
                         <li className="advantages-list__item list-item">
-                            <img src="/kr-5/speed.png" alt="Иконка 'палец вверх', символ качества" className="advatages-list__image"/>
+                            <img src="/kr-5-src/speed.png" alt="Иконка 'палец вверх', символ качества" className="advatages-list__image"/>
                             <p className="advantages-list__description">Высокое качество</p>
                         </li>
                     </ul>

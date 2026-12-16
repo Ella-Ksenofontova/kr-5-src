@@ -12,9 +12,9 @@ export default function Header() {
             </button>
             <nav className={`header__nav ${menuIsOpen ? 'header__nav_open' : ''}`}>
                 <ul className="header__nav-list list">
-                    <li className="header__nav-item"><a href="/kr-5/catalog" className="header__nav-link">Каталог</a></li>
-                    <li className="header__nav-item"><a href="/kr-5/contacts" className="header__nav-link">Обратная связь</a></li>
-                    <li className="header__nav-item"><a href="/kr-5/cart" className="header__nav-link">Корзина</a></li>
+                    <li className="header__nav-item"><a href="/kr-5-src/catalog" className="header__nav-link">Каталог</a></li>
+                    <li className="header__nav-item"><a href="/kr-5-src/contacts" className="header__nav-link">Обратная связь</a></li>
+                    <li className="header__nav-item"><a href="/kr-5-src/cart" className="header__nav-link">Корзина</a></li>
                 </ul>
             </nav>
         </header>

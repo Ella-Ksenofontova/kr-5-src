@@ -44,7 +44,7 @@ export default function CartPage() {
                     </ul>
                     <hr className="cart-page__divider divider" />
                     <p className="cart-page__total-price">Общая сумма: {cartItems.reduce((total, item) => total + item.price, 0)} руб.</p>
-                    <a className="cart-page__checkout-button" href="/kr-5/order">Перейти к оформлению</a>
+                    <a className="cart-page__checkout-button" href="/kr-5-src/order">Перейти к оформлению</a>
                 </>
                 )}
 

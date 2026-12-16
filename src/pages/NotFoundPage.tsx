@@ -11,7 +11,7 @@ export default function NotFoundPage() {
             <Header />
             <main className="main not-found-page">
                 <h1 className="heading">Страница не найдена</h1>
-                <a href="/kr-5/">Вернуться на главную</a>
+                <a href="/kr-5-src/">Вернуться на главную</a>
             </main>
             <Footer />
         </>
