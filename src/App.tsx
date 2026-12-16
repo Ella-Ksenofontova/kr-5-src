@@ -1,5 +1,5 @@
 import './App.css'
-import { BrowserRouter, Routes, Route } from 'react-router'
+import { Routes, Route, HashRouter } from 'react-router'
 import HomePage from './pages/HomePage'
 import CatalogPage from './pages/CatalogPage'
 import ProductPage from './pages/ProductPage'
@@ -10,7 +10,7 @@ import NotFoundPage from './pages/NotFoundPage'
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/kr-5-src/" element={<HomePage/>}/>
         <Route path="/kr-5-src/catalog" element={<CatalogPage/>}/>
@@ -20,7 +20,7 @@ function App() {
         <Route path="/kr-5-src/order" element={<OrderPage/>}/>
         <Route path="*" element={<NotFoundPage/>}/>
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
